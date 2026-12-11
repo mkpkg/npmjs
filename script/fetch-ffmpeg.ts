@@ -214,7 +214,7 @@ async function processTarget(
   }
 
   await writeFile(
-    path.join(pkgDir, 'SOURCES.json'),
+    path.join(pkgDir, 'sources.json'),
     JSON.stringify(
       {
         ffmpegVersion: version,
