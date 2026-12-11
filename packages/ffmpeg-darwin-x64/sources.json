@@ -1,0 +1,17 @@
+{
+  "ffmpegVersion": "9.1",
+  "channel": "Martin Riedl release",
+  "downloads": [
+    {
+      "name": "ffmpeg",
+      "url": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffmpeg.zip",
+      "sha256": "35b3d82cccc2c1d644d49d15f5e57eb913a08ef68f798042c90eecec62c51f1e"
+    },
+    {
+      "name": "ffprobe",
+      "url": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffprobe.zip",
+      "sha256": "41ca7b7cba7992e33f1da3f1bf54db8ec103a4d387b1bfac3162062e8b1074ad"
+    }
+  ],
+  "fetchedAt": "2026-12-11T04:31:41.411Z"
+}

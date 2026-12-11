@@ -17,10 +17,28 @@
         "ffprobe": "bin/ffprobe.js",
       },
       "optionalDependencies": {
+        "@mkpkg/ffmpeg-darwin-arm64": "9.1.0",
+        "@mkpkg/ffmpeg-darwin-x64": "9.1.0",
         "@mkpkg/ffmpeg-linux-arm64": "9.1.0",
         "@mkpkg/ffmpeg-linux-x64": "9.1.0",
         "@mkpkg/ffmpeg-win32-arm64": "9.1.0",
         "@mkpkg/ffmpeg-win32-x64": "9.1.0",
+      },
+    },
+    "packages/ffmpeg-darwin-arm64": {
+      "name": "@mkpkg/ffmpeg-darwin-arm64",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg",
+        "ffprobe": "bin/ffprobe",
+      },
+    },
+    "packages/ffmpeg-darwin-x64": {
+      "name": "@mkpkg/ffmpeg-darwin-x64",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg",
+        "ffprobe": "bin/ffprobe",
       },
     },
     "packages/ffmpeg-linux-arm64": {
@@ -58,6 +76,10 @@
   },
   "packages": {
     "@mkpkg/ffmpeg": ["@mkpkg/ffmpeg@workspace:packages/ffmpeg"],
+
+    "@mkpkg/ffmpeg-darwin-arm64": ["@mkpkg/ffmpeg-darwin-arm64@workspace:packages/ffmpeg-darwin-arm64"],
+
+    "@mkpkg/ffmpeg-darwin-x64": ["@mkpkg/ffmpeg-darwin-x64@workspace:packages/ffmpeg-darwin-x64"],
 
     "@mkpkg/ffmpeg-linux-arm64": ["@mkpkg/ffmpeg-linux-arm64@workspace:packages/ffmpeg-linux-arm64"],
 

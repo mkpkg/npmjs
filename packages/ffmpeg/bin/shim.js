@@ -8,6 +8,8 @@ const PLATFORM_PACKAGES = {
   'win32-arm64': '@mkpkg/ffmpeg-win32-arm64',
   'linux-x64': '@mkpkg/ffmpeg-linux-x64',
   'linux-arm64': '@mkpkg/ffmpeg-linux-arm64',
+  'darwin-x64': '@mkpkg/ffmpeg-darwin-x64',
+  'darwin-arm64': '@mkpkg/ffmpeg-darwin-arm64',
 };
 
 function run(tool) {

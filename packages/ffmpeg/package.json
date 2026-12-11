@@ -15,7 +15,9 @@
     "@mkpkg/ffmpeg-win32-x64": "9.1.0",
     "@mkpkg/ffmpeg-win32-arm64": "9.1.0",
     "@mkpkg/ffmpeg-linux-x64": "9.1.0",
-    "@mkpkg/ffmpeg-linux-arm64": "9.1.0"
+    "@mkpkg/ffmpeg-linux-arm64": "9.1.0",
+    "@mkpkg/ffmpeg-darwin-x64": "9.1.0",
+    "@mkpkg/ffmpeg-darwin-arm64": "9.1.0"
   },
   "publishConfig": {
     "access": "public"

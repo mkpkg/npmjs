@@ -1,0 +1,19 @@
+{
+  "name": "@mkpkg/ffmpeg-darwin-x64",
+  "version": "9.1.0",
+  "description": "FFmpeg 9.1 binaries for macOS x64 (Intel)",
+  "license": "GPL-3.0-or-later",
+  "os": ["darwin"],
+  "cpu": ["x64"],
+  "bin": {
+    "ffmpeg": "bin/ffmpeg",
+    "ffprobe": "bin/ffprobe"
+  },
+  "files": ["bin"],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
