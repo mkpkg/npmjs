@@ -202,7 +202,8 @@ async function processTarget(
   await extract(archive, target.archiveType, extractDir);
 
   const pkgDirName = target.packageName.split('/')[1];
-  const binDir = path.join(PACKAGES_DIR, pkgDirName, 'bin');
+  const pkgDir = path.join(PACKAGES_DIR, pkgDirName);
+  const binDir = path.join(pkgDir, 'bin');
   await mkdir(binDir, { recursive: true });
   for (const name of target.binaries) {
     const src = await findBinary(extractDir, name);
@@ -213,7 +214,7 @@ async function processTarget(
   }
 
   await writeFile(
-    path.join(binDir, 'SOURCES.json'),
+    path.join(pkgDir, 'SOURCES.json'),
     JSON.stringify(
       {
         ffmpegVersion: version,
