@@ -1,0 +1,19 @@
+{
+  "name": "@mkpkg/ffmpeg-win32-x64",
+  "version": "9.1.0",
+  "description": "FFmpeg 9.1 binaries for Windows x64",
+  "license": "GPL-3.0-or-later",
+  "os": ["win32"],
+  "cpu": ["x64"],
+  "bin": {
+    "ffmpeg": "bin/ffmpeg.exe",
+    "ffprobe": "bin/ffprobe.exe"
+  },
+  "files": ["bin"],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

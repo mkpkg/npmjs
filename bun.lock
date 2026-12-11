@@ -1,0 +1,78 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "@mkpkg/ffmpeg-monorepo",
+      "devDependencies": {
+        "@types/bun": "latest",
+        "@types/node": "latest",
+      },
+    },
+    "packages/ffmpeg": {
+      "name": "@mkpkg/ffmpeg",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg.js",
+        "ffprobe": "bin/ffprobe.js",
+      },
+      "optionalDependencies": {
+        "@mkpkg/ffmpeg-linux-arm64": "9.1.0",
+        "@mkpkg/ffmpeg-linux-x64": "9.1.0",
+        "@mkpkg/ffmpeg-win32-arm64": "9.1.0",
+        "@mkpkg/ffmpeg-win32-x64": "9.1.0",
+      },
+    },
+    "packages/ffmpeg-linux-arm64": {
+      "name": "@mkpkg/ffmpeg-linux-arm64",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg",
+        "ffprobe": "bin/ffprobe",
+      },
+    },
+    "packages/ffmpeg-linux-x64": {
+      "name": "@mkpkg/ffmpeg-linux-x64",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg",
+        "ffprobe": "bin/ffprobe",
+      },
+    },
+    "packages/ffmpeg-win32-arm64": {
+      "name": "@mkpkg/ffmpeg-win32-arm64",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg.exe",
+        "ffprobe": "bin/ffprobe.exe",
+      },
+    },
+    "packages/ffmpeg-win32-x64": {
+      "name": "@mkpkg/ffmpeg-win32-x64",
+      "version": "9.1.0",
+      "bin": {
+        "ffmpeg": "bin/ffmpeg.exe",
+        "ffprobe": "bin/ffprobe.exe",
+      },
+    },
+  },
+  "packages": {
+    "@mkpkg/ffmpeg": ["@mkpkg/ffmpeg@workspace:packages/ffmpeg"],
+
+    "@mkpkg/ffmpeg-linux-arm64": ["@mkpkg/ffmpeg-linux-arm64@workspace:packages/ffmpeg-linux-arm64"],
+
+    "@mkpkg/ffmpeg-linux-x64": ["@mkpkg/ffmpeg-linux-x64@workspace:packages/ffmpeg-linux-x64"],
+
+    "@mkpkg/ffmpeg-win32-arm64": ["@mkpkg/ffmpeg-win32-arm64@workspace:packages/ffmpeg-win32-arm64"],
+
+    "@mkpkg/ffmpeg-win32-x64": ["@mkpkg/ffmpeg-win32-x64@workspace:packages/ffmpeg-win32-x64"],
+
+    "@types/bun": ["@types/bun@1.4.5", "https://registry.npmmirror.com/@types/bun/-/bun-1.4.5.tgz", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
+
+    "@types/node": ["@types/node@26.6.12", "https://registry.npmmirror.com/@types/node/-/node-26.6.12.tgz", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],
+
+    "bun-types": ["bun-types@1.4.5", "https://registry.npmmirror.com/bun-types/-/bun-types-1.4.5.tgz", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-ECHn+9dhL3wv0G6u0+7dQvrnaimXiRDxxerYBmhTaLyJEEuvTPWk2Fye3XIf5Y++JIIiHKfQw4Z7V5D8KuiXbg=="],
+
+    "undici-types": ["undici-types@8.9.0", "https://registry.npmmirror.com/undici-types/-/undici-types-8.9.0.tgz", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+  }
+}

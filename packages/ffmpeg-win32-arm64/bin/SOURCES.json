@@ -1,0 +1,8 @@
+{
+  "ffmpegVersion": "9.1",
+  "channel": "FFmpeg-Builds GPL static",
+  "release": "latest",
+  "source": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n9.1-latest-winarm64-gpl-9.1.zip",
+  "sha256": "e5e059fc3d351f2cd63523e5e24e4b5c72980bc66f598431cd2455ecd8052a48",
+  "fetchedAt": "2026-12-11T02:08:52.048Z"
+}

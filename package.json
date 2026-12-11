@@ -1,0 +1,14 @@
+{
+  "name": "@mkpkg/ffmpeg-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "fetch": "bun script/fetch-ffmpeg.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "latest"
+  },
+  "packageManager": "bun@1.4.5"
+}

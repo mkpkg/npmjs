@@ -1,0 +1,19 @@
+{
+  "name": "@mkpkg/ffmpeg-linux-arm64",
+  "version": "9.1.0",
+  "description": "FFmpeg 9.1 binaries for Linux arm64",
+  "license": "GPL-3.0-or-later",
+  "os": ["linux"],
+  "cpu": ["arm64"],
+  "bin": {
+    "ffmpeg": "bin/ffmpeg",
+    "ffprobe": "bin/ffprobe"
+  },
+  "files": ["bin"],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
